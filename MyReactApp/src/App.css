@@ -1,0 +1,11 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.popup {
+  position: fixed; top: 30%; left: 40%;
+  background: white; padding: 15px; border: 1px solid black;
+}
